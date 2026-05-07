@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ことマップ - プライバシーポリシー</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; color: #3D2B1A; background: #FDFAF5; }
+    h1 { color: #F4845F; font-size: 22px; }
+    h2 { font-size: 16px; margin-top: 28px; border-left: 4px solid #F4845F; padding-left: 10px; }
+    p, li { font-size: 14px; line-height: 1.8; color: #4A3828; }
+    ul { padding-left: 20px; }
+    .date { color: #9A7B5E; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>🗺️ ことマップ プライバシーポリシー</h1>
+  <p class="date">最終更新: 2026年5月</p>
+
+  <p>ことマップ（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。</p>
+
+  <h2>1. 収集する情報</h2>
+  <ul>
+    <li>写真データ（端末内の写真ライブラリから選択したもの）</li>
+    <li>写真のEXIF情報（撮影日時・GPS座標）</li>
+    <li>お子様またはご利用者のニックネーム・生年月日（任意）</li>
+    <li>Firebase による匿名または Apple ID による認証情報</li>
+    <li>Notion インテグレーショントークン（設定した場合のみ）</li>
+  </ul>
+
+  <h2>2. 情報の利用目的</h2>
+  <ul>
+    <li>地図上への思い出のピン表示</li>
+    <li>AI による日記コメントの自動生成</li>
+    <li>Notion データベースへの日記同期（設定した場合のみ）</li>
+    <li>アプリの基本機能の提供</li>
+  </ul>
+
+  <h2>3. 第三者への提供</h2>
+  <ul>
+    <li>Google LLC（Google Maps API / Firebase）: 地図表示・データ保存</li>
+    <li>Anthropic PBC / Google DeepMind（AI API）: 日記生成のためのテキスト情報</li>
+    <li>Notion Labs Inc.（Notion API）: 日記の同期（設定した場合のみ）</li>
+  </ul>
+  <p>写真の画像データを AI API に送信する場合、学習には使用されません。上記以外の第三者への個人情報の提供は行いません。</p>
+
+  <h2>4. データの保存</h2>
+  <p>写真データは Firebase Storage に暗号化して保存されます。Notion のアクセストークンはデバイスのセキュアストレージ（iOS Keychain）に保存され、サーバーには送信されません。</p>
+
+  <h2>5. お子様の情報</h2>
+  <p>本アプリは保護者の方がお子様の思い出を記録するためのアプリです。お子様の個人情報（名前・生年月日）は任意入力であり、アプリ機能の向上目的には使用しません。ニックネームのご使用を推奨します。</p>
+
+  <h2>6. セキュリティ</h2>
+  <p>Firebase Authentication によりユーザーデータを保護しています。Firestore セキュリティルールにより、他のユーザーのデータへのアクセスを防止しています。</p>
+
+  <h2>7. ユーザーの権利</h2>
+  <p>プロフィール情報の変更・削除、Notion 連携の解除はアプリの設定画面から行えます。Firebaseに保存されたデータはアプリ内の削除機能よりご利用ください。</p>
+
+  <h2>8. お問い合わせ</h2>
+  <p>プライバシーに関するご質問は、App Store のサポートページよりご連絡ください。</p>
+</body>
+</html>
